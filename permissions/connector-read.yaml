@@ -11,5 +11,6 @@ includedPermissions:
   - container.clusters.list
   - monitoring.timeSeries.list
   - recommender.computeInstanceMachineTypeRecommendations.list
+  - recommender.usageCommitmentRecommendations.list
   - resourcemanager.projects.get
   - serviceusage.services.get
